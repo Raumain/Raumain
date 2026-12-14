@@ -1,9 +1,8 @@
 <h1 align="center">Hi 👋, I'm Romain</h1>
 <h3 align="center">A web developer 💻</h3>
 
-- 🔭 I’m currently working on [Omnidump](https://github.com/Raumain/omnidump)
-
-- 👨‍💻 All of my projects are available at [https://romainthibaud.com/portoflio](https://romainthibaud.com) (not up to date)
+- 🔭 I’m currently working on [Hexamap](https://github.com/Raumain/hexamap)
+👉 [Play Hexamap](hexamap.fr) 🇫🇷
 
 - 🐦 **_Raumain**
 
